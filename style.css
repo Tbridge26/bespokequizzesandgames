@@ -303,6 +303,7 @@ nav {
 }
 .clients-row-top .client-logo-img { height: 44px; max-width: 200px; }
 .clients-row-top .client-logo-lego { height: 72px !important; }
+.client-logo-investec { height: 36px; max-width: 180px; }
 @media (max-width: 600px) {
   .clients-row-top { gap: 32px; }
   .clients-row-top .client-logo-img { height: 32px; }
