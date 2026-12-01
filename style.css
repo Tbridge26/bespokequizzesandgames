@@ -264,16 +264,16 @@ nav {
   color: var(--white);
 }
 
-/* ── CLIENTS BANNER ── */
-.clients-banner {
+/* ── CLIENTS STRIP (static, all logos visible) ── */
+.clients-strip {
   background: #dcdcdc;
   border-top: 1px solid rgba(0,0,0,0.15);
   border-bottom: 1px solid rgba(0,0,0,0.15);
-  padding: 16px 24px;
+  padding: 28px 24px 32px;
   display: flex;
+  flex-direction: column;
   align-items: center;
-  gap: 24px;
-  overflow: hidden;
+  gap: 22px;
 }
 .clients-label {
   font-size: 0.7rem;
@@ -284,26 +284,31 @@ nav {
   white-space: nowrap;
   flex-shrink: 0;
 }
-.clients-track-wrapper {
-  overflow: hidden;
-  flex: 1;
-}
-.clients-track {
+.clients-row {
   display: flex;
+  flex-wrap: wrap;
   align-items: center;
-  gap: 56px;
-  animation: scroll-logos 18s linear infinite;
-  width: max-content;
+  justify-content: center;
+  max-width: 1100px;
 }
+.clients-row-top { gap: 64px; }
+.clients-row-bottom { gap: 24px 48px; }
 .client-logo-img {
   height: 28px;
   width: auto;
+  max-width: 150px;
+  object-fit: contain;
   flex-shrink: 0;
   opacity: 0.9;
 }
-@keyframes scroll-logos {
-  0%   { transform: translateX(0); }
-  100% { transform: translateX(-50%); }
+.clients-row-top .client-logo-img { height: 44px; max-width: 200px; }
+.clients-row-top .client-logo-lego { height: 72px !important; }
+@media (max-width: 600px) {
+  .clients-row-top { gap: 32px; }
+  .clients-row-top .client-logo-img { height: 32px; }
+  .clients-row-top .client-logo-lego { height: 56px !important; }
+  .clients-row-bottom { gap: 18px 28px; }
+  .client-logo-img { height: 22px; }
 }
 
 /* ── ROUNDS GRID ── */
